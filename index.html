@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiro Ghost Runner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1 class="game-title">KIRO GHOST RUNNER</h1>
+        <div class="score-board">
+            <span id="score">Score: 0</span>
+            <span id="high-score">Best: 0</span>
+        </div>
+        <div class="game-area" id="game-area">
+            <div class="ground"></div>
+            <div class="kiro-ghost" id="kiro">
+                <div class="ghost-body">
+                    <div class="ghost-eyes">
+                        <div class="eye"></div>
+                        <div class="eye"></div>
+                    </div>
+                    <div class="ghost-mouth"></div>
+                    <div class="ghost-tail">
+                        <div class="tail-wave"></div>
+                        <div class="tail-wave"></div>
+                        <div class="tail-wave"></div>
+                    </div>
+                </div>
+            </div>
+            <div id="obstacles"></div>
+            <div class="start-screen" id="start-screen">
+                <p>Presiona <kbd>ESPACIO</kbd> para saltar</p>
+                <p class="sub-text">Esquiva los obstaculos y acumula puntos</p>
+            </div>
+            <div class="game-over-screen" id="game-over-screen" style="display:none;">
+                <h2>GAME OVER</h2>
+                <p>Puntaje: <span id="final-score">0</span></p>
+                <p class="sub-text">Presiona ESPACIO para reiniciar</p>
+            </div>
+        </div>
+        <p class="instructions">ESPACIO o Click para saltar</p>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
